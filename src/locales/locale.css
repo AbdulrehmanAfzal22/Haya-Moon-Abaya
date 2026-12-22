@@ -1,0 +1,91 @@
+.store-language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem .8rem;
+  padding: .2rem .65rem;
+  border-block-start: 1px solid #ddcbb270;
+  background: #f6eee0;
+  color: #44271d;
+}
+.store-language__label {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font: 700 .78rem/1.3 system-ui, sans-serif;
+}
+.store-language__options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .15rem;
+}
+.store-language__options button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 40px;
+  padding: .25rem .65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: #44271d;
+  font: 600 .82rem/1.4 system-ui, sans-serif;
+  cursor: pointer;
+}
+.store-language__options button:hover { border-color: #ab825b; }
+.store-language__options button[aria-pressed="true"] {
+  background: #653c27;
+  color: #fffaf2;
+}
+.store-language__options button:focus-visible { outline: 2px solid #653c27; outline-offset: 2px; }
+.store-regions {
+  grid-column: 1 / -1;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid #fff3df45;
+  color: #fff7e8;
+}
+.store-regions h2 { margin: 0 0 .6rem; font: 700 .82rem/1.4 var(--font-body); }
+.store-regions ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem .8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.store-regions li {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  padding: .26rem .55rem;
+  border: 1px solid #fff3df45;
+  border-radius: 999px;
+  font-size: .82rem;
+}
+@media (max-width: 380px) {
+  .store-language { gap: .25rem .45rem; }
+  .store-language__label svg { display: none; }
+  .store-language__options button { padding-inline: .43rem; }
+}
+[dir=rtl] { --font-display: Georgia, 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; --font-body: Arial, 'Noto Sans Arabic', sans-serif; }
+[dir=rtl] .haya-lockup,
+[dir=rtl] .hood-announcement__track,
+[dir=rtl] .hood-colour-track { direction: ltr; }
+[dir=rtl] .hood-colour-card { direction: rtl; }
+[dir=rtl] .luxury-header__action-label,
+[dir=rtl] .luxury-header__desktop-nav a,
+[dir=rtl] .hood-kicker,
+[dir=rtl] .shop-eyebrow,
+[dir=rtl] .hood-footer nav h2 { letter-spacing: normal; }
+[dir=rtl] #main :is(.hood-section__heading h2,.shop-header h1,.hood-newsletter h2) { letter-spacing: normal; }
+[dir=rtl] .luxury-header__drawer-inner { text-align: start; }
+[dir=rtl] .hood-instagram-controls svg { transform: scaleX(-1); }
+[lang=hi] { --font-display: 'Noto Serif Devanagari', Georgia, serif; --font-body: 'Noto Sans Devanagari', system-ui, sans-serif; }
+[dir=rtl] .luxury-header__drawer-close { right: auto; inset-inline-end: 1.25rem; }
+[dir=rtl] .shop-collection-nav__group { margin-left: 0; margin-inline-start: 1rem; }
+[dir=rtl] .hood-announcement__group { letter-spacing: normal; }
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .luxury-header__action-label { display: none; }
+}

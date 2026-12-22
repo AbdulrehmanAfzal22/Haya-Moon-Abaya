@@ -1,0 +1,7 @@
+import {useLocale} from '../locales/LocaleContext';
+import {LocalizedHeading} from '../locales/LocalizedHeading';
+import {ArrowUpRight,Scissors,Layers,Heart} from 'lucide-react';
+import {Link} from 'react-router-dom';
+export default function WhyChooseUs(){
+  const {t} = useLocale();
+return <section className="hood-why" aria-labelledby="hood-why-title"><svg className="hood-why__wave hood-why__wave--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23C180 4 270 49 480 27S740 5 960 26 1200 48 1440 19V0H0Z"/></svg><div className="hood-why__inner"><p className="hood-kicker">{t("The Haya Moon Abaya collection")}</p><h2 id="hood-why-title"><LocalizedHeading phrase="For every occasion."/></h2><span className="hood-why__stroke" aria-hidden="true"/><p className="hood-why__intro">{t("Explore simple everyday abayas and embroidered styles for special occasions.")}</p><div className="hood-why__details"><span><Scissors size={19}/>{' '+t("Considered details")}</span><span><Layers size={19}/>{' '+t("Easy to style")}</span><span><Heart size={19}/>{' '+t("Made for special occasions")}</span></div><Link to="/about" className="hood-why__link">{t("About Haya Moon Abaya")+' '}<ArrowUpRight size={16}/></Link></div><svg className="hood-why__wave hood-why__wave--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 29C160 54 300 7 480 29S760 53 960 29 1240 7 1440 32V60H0Z"/></svg></section>;}

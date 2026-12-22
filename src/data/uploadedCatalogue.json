@@ -1,0 +1,1070 @@
+{
+  "products": [
+    {
+      "id": "haya-blush-pink-lace-abaya",
+      "name": "Blush Pink Lace Abaya",
+      "description": "Soft pink abaya with light lace detailing.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:59:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-blush-pink-lace-abaya-front",
+          "path": "/assets/catalog/haya-blush-pink-lace-abaya/front.webp",
+          "alt": "Blush Pink Lace Abaya",
+          "position": 0,
+          "color": "Blush Pink"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Blush Pink",
+          "color_hex": "#efb6b9"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-blush-pink-lace-abaya-colour",
+          "color": "Blush Pink",
+          "color_hex": "#efb6b9",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-silver-grey-crystal-abaya",
+      "name": "Silver Grey Crystal Abaya",
+      "description": "Silver grey abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:58:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-silver-grey-crystal-abaya-front",
+          "path": "/assets/catalog/haya-silver-grey-crystal-abaya/front.webp",
+          "alt": "Silver Grey Crystal Abaya",
+          "position": 0,
+          "color": "Silver Grey"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Silver Grey",
+          "color_hex": "#b9b5bd"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-silver-grey-crystal-abaya-colour",
+          "color": "Silver Grey",
+          "color_hex": "#b9b5bd",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-pistachio-crystal-abaya",
+      "name": "Pistachio Crystal Abaya",
+      "description": "Pistachio abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:57:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "haya-pistachio-crystal-abaya-front",
+          "path": "/assets/catalog/haya-pistachio-crystal-abaya/front.webp",
+          "alt": "Pistachio Crystal Abaya",
+          "position": 0,
+          "color": "Pistachio"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Pistachio",
+          "color_hex": "#9ba757"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-pistachio-crystal-abaya-colour",
+          "color": "Pistachio",
+          "color_hex": "#9ba757",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-navy-crystal-abaya",
+      "name": "Navy Crystal Abaya",
+      "description": "Navy abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:56:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-navy-crystal-abaya-front",
+          "path": "/assets/catalog/haya-navy-crystal-abaya/front.webp",
+          "alt": "Navy Crystal Abaya",
+          "position": 0,
+          "color": "Navy"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Navy",
+          "color_hex": "#202c50"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-navy-crystal-abaya-colour",
+          "color": "Navy",
+          "color_hex": "#202c50",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-flowing-abaya",
+      "name": "Black Flowing Abaya",
+      "description": "Black abaya with a softly draped silhouette.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:55:00+00:00",
+      "featured": true,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-flowing-abaya-front",
+          "path": "/assets/catalog/haya-black-flowing-abaya/front.webp",
+          "alt": "Black Flowing Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#1a1919"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-flowing-abaya-colour",
+          "color": "Black",
+          "color_hex": "#1a1919",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-beaded-abaya",
+      "name": "Black Beaded Abaya",
+      "description": "Black abaya with tonal details.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:54:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-beaded-abaya-front",
+          "path": "/assets/catalog/haya-black-beaded-abaya/front.webp",
+          "alt": "Black Beaded Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#242323"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-beaded-abaya-colour",
+          "color": "Black",
+          "color_hex": "#242323",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-crystal-abaya",
+      "name": "Black Crystal Abaya",
+      "description": "Black abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:53:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-crystal-abaya-front",
+          "path": "/assets/catalog/haya-black-crystal-abaya/front.webp",
+          "alt": "Black Crystal Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#212121"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-crystal-abaya-colour",
+          "color": "Black",
+          "color_hex": "#212121",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-burgundy-lace-trim-abaya",
+      "name": "Burgundy Lace-Trim Abaya",
+      "description": "Burgundy abaya with contrasting ivory lace trim.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:52:00+00:00",
+      "featured": true,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-burgundy-lace-trim-abaya-front",
+          "path": "/assets/catalog/haya-burgundy-lace-trim-abaya/front.webp",
+          "alt": "Burgundy Lace-Trim Abaya",
+          "position": 0,
+          "color": "Burgundy"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Burgundy",
+          "color_hex": "#581425"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-burgundy-lace-trim-abaya-colour",
+          "color": "Burgundy",
+          "color_hex": "#581425",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-wide-sleeve-abaya",
+      "name": "Black Wide-Sleeve Abaya",
+      "description": "Black studio abaya with wide sleeves.",
+      "status": "published",
+      "category_id": "black-abayas",
+      "categories": {
+        "id": "black-abayas",
+        "slug": "black-abayas",
+        "name": "Black Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:51:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "haya-black-wide-sleeve-abaya-front",
+          "path": "/assets/catalog/haya-black-wide-sleeve-abaya/front.webp",
+          "alt": "Black Wide-Sleeve Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#1b1b1c"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-wide-sleeve-abaya-colour",
+          "color": "Black",
+          "color_hex": "#1b1b1c",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-violet-floral-abaya",
+      "name": "Black Violet Floral Abaya",
+      "description": "Black abaya with violet floral detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:50:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-violet-floral-abaya-front",
+          "path": "/assets/catalog/haya-black-violet-floral-abaya/front.webp",
+          "alt": "Black Violet Floral Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#1c1a20"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-violet-floral-abaya-colour",
+          "color": "Black",
+          "color_hex": "#1c1a20",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-navy-lace-trim-abaya",
+      "name": "Navy Lace-Trim Abaya",
+      "description": "Navy abaya with ivory lace trim.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:49:00+00:00",
+      "featured": true,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-navy-lace-trim-abaya-front",
+          "path": "/assets/catalog/haya-navy-lace-trim-abaya/front.webp",
+          "alt": "Navy Lace-Trim Abaya",
+          "position": 0,
+          "color": "Navy"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Navy",
+          "color_hex": "#18233e"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-navy-lace-trim-abaya-colour",
+          "color": "Navy",
+          "color_hex": "#18233e",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-burgundy-embellished-abaya",
+      "name": "Burgundy Embellished Abaya",
+      "description": "Burgundy abaya with a darker embellished bodice.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:48:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-burgundy-embellished-abaya-front",
+          "path": "/assets/catalog/haya-burgundy-embellished-abaya/front.webp",
+          "alt": "Burgundy Embellished Abaya",
+          "position": 0,
+          "color": "Burgundy"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Burgundy",
+          "color_hex": "#611c30"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-burgundy-embellished-abaya-colour",
+          "color": "Burgundy",
+          "color_hex": "#611c30",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-blush-embroidered-abaya",
+      "name": "Blush Embroidered Abaya",
+      "description": "Blush beige abaya with embroidery down the front.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:47:00+00:00",
+      "featured": true,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-blush-embroidered-abaya-front",
+          "path": "/assets/catalog/haya-blush-embroidered-abaya/front.webp",
+          "alt": "Blush Embroidered Abaya",
+          "position": 0,
+          "color": "Blush Beige"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Blush Beige",
+          "color_hex": "#d9b6a6"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-blush-embroidered-abaya-colour",
+          "color": "Blush Beige",
+          "color_hex": "#d9b6a6",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-embellished-panel-abaya",
+      "name": "Black Embellished Panel Abaya",
+      "description": "Black abaya with an embellished upper panel.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:46:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-embellished-panel-abaya-front",
+          "path": "/assets/catalog/haya-black-embellished-panel-abaya/front.webp",
+          "alt": "Black Embellished Panel Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#252326"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-embellished-panel-abaya-colour",
+          "color": "Black",
+          "color_hex": "#252326",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-garden-floral-abaya",
+      "name": "Black Garden Floral Abaya",
+      "description": "Black abaya with multicolour floral detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:45:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-garden-floral-abaya-front",
+          "path": "/assets/catalog/haya-black-garden-floral-abaya/front.webp",
+          "alt": "Black Garden Floral Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#1c1c1c"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-garden-floral-abaya-colour",
+          "color": "Black",
+          "color_hex": "#1c1c1c",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-taupe-textured-abaya",
+      "name": "Taupe Textured Abaya",
+      "description": "Taupe abaya with a textured upper panel.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:44:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-taupe-textured-abaya-front",
+          "path": "/assets/catalog/haya-taupe-textured-abaya/front.webp",
+          "alt": "Taupe Textured Abaya",
+          "position": 0,
+          "color": "Taupe"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Taupe",
+          "color_hex": "#a39488"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-taupe-textured-abaya-colour",
+          "color": "Taupe",
+          "color_hex": "#a39488",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-plum-embroidered-abaya",
+      "name": "Plum Embroidered Abaya",
+      "description": "Plum abaya with tonal embroidery.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:43:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-plum-embroidered-abaya-front",
+          "path": "/assets/catalog/haya-plum-embroidered-abaya/front.webp",
+          "alt": "Plum Embroidered Abaya",
+          "position": 0,
+          "color": "Plum"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Plum",
+          "color_hex": "#54313b"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-plum-embroidered-abaya-colour",
+          "color": "Plum",
+          "color_hex": "#54313b",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-ivory-crystal-abaya",
+      "name": "Ivory Crystal Abaya",
+      "description": "Ivory abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:42:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-ivory-crystal-abaya-front",
+          "path": "/assets/catalog/haya-ivory-crystal-abaya/front.webp",
+          "alt": "Ivory Crystal Abaya",
+          "position": 0,
+          "color": "Ivory"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Ivory",
+          "color_hex": "#eee9df"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-ivory-crystal-abaya-colour",
+          "color": "Ivory",
+          "color_hex": "#eee9df",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-chestnut-crystal-abaya",
+      "name": "Chestnut Crystal Abaya",
+      "description": "Chestnut abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:41:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-chestnut-crystal-abaya-front",
+          "path": "/assets/catalog/haya-chestnut-crystal-abaya/front.webp",
+          "alt": "Chestnut Crystal Abaya",
+          "position": 0,
+          "color": "Chestnut"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Chestnut",
+          "color_hex": "#70452f"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-chestnut-crystal-abaya-colour",
+          "color": "Chestnut",
+          "color_hex": "#70452f",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-mauve-crystal-abaya",
+      "name": "Mauve Crystal Abaya",
+      "description": "Mauve abaya with scattered crystal accents.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:40:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-mauve-crystal-abaya-front",
+          "path": "/assets/catalog/haya-mauve-crystal-abaya/front.webp",
+          "alt": "Mauve Crystal Abaya",
+          "position": 0,
+          "color": "Mauve"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Mauve",
+          "color_hex": "#a17f8d"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-mauve-crystal-abaya-colour",
+          "color": "Mauve",
+          "color_hex": "#a17f8d",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-charcoal-trim-abaya",
+      "name": "Charcoal Trim Abaya",
+      "description": "Charcoal abaya with contrasting trim.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:39:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-charcoal-trim-abaya-front",
+          "path": "/assets/catalog/haya-charcoal-trim-abaya/front.webp",
+          "alt": "Charcoal Trim Abaya",
+          "position": 0,
+          "color": "Charcoal"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Charcoal",
+          "color_hex": "#4c4746"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-charcoal-trim-abaya-colour",
+          "color": "Charcoal",
+          "color_hex": "#4c4746",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-gold-floral-abaya",
+      "name": "Black Gold Floral Abaya",
+      "description": "Black abaya with gold floral detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:38:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-gold-floral-abaya-front",
+          "path": "/assets/catalog/haya-black-gold-floral-abaya/front.webp",
+          "alt": "Black Gold Floral Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#231e1b"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-gold-floral-abaya-colour",
+          "color": "Black",
+          "color_hex": "#231e1b",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-silver-floral-abaya",
+      "name": "Black Silver Floral Abaya",
+      "description": "Black abaya with silver floral detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:37:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "haya-black-silver-floral-abaya-front",
+          "path": "/assets/catalog/haya-black-silver-floral-abaya/front.webp",
+          "alt": "Black Silver Floral Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#242424"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-silver-floral-abaya-colour",
+          "color": "Black",
+          "color_hex": "#242424",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-blue-double-breasted-style",
+      "name": "Blue Double-Breasted Style",
+      "description": "Blue tailored style with gold-tone buttons.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:36:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-blue-double-breasted-style-front",
+          "path": "/assets/catalog/haya-blue-double-breasted-style/front.webp",
+          "alt": "Blue Double-Breasted Style",
+          "position": 0,
+          "color": "Blue"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Blue",
+          "color_hex": "#205482"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-blue-double-breasted-style-colour",
+          "color": "Blue",
+          "color_hex": "#205482",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-deep-burgundy-draped-abaya",
+      "name": "Deep Burgundy Draped Abaya",
+      "description": "Deep burgundy abaya with a flowing silhouette.",
+      "status": "published",
+      "category_id": "colour-abayas",
+      "categories": {
+        "id": "colour-abayas",
+        "slug": "colour-abayas",
+        "name": "Colour Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:34:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "haya-deep-burgundy-draped-abaya-front",
+          "path": "/assets/catalog/haya-deep-burgundy-draped-abaya/front.webp",
+          "alt": "Deep Burgundy Draped Abaya",
+          "position": 0,
+          "color": "Burgundy"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Burgundy",
+          "color_hex": "#521625"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-deep-burgundy-draped-abaya-colour",
+          "color": "Burgundy",
+          "color_hex": "#521625",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "haya-black-emerald-floral-abaya",
+      "name": "Black Emerald Floral Abaya",
+      "description": "Black abaya with emerald floral detailing.",
+      "status": "published",
+      "category_id": "embroidered-abayas",
+      "categories": {
+        "id": "embroidered-abayas",
+        "slug": "embroidered-abayas",
+        "name": "Embroidered Abayas",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "enquiry_only": true,
+      "created_at": "2026-12-21T11:33:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "haya-black-emerald-floral-abaya-front",
+          "path": "/assets/catalog/haya-black-emerald-floral-abaya/front.webp",
+          "alt": "Black Emerald Floral Abaya",
+          "position": 0,
+          "color": "Black"
+        }
+      ],
+      "inquiry_colours": [
+        {
+          "color": "Black",
+          "color_hex": "#18211d"
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "haya-black-emerald-floral-abaya-colour",
+          "color": "Black",
+          "color_hex": "#18211d",
+          "active": true
+        }
+      ]
+    }
+  ]
+}

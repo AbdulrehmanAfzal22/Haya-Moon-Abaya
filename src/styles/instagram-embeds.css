@@ -1,0 +1,168 @@
+.hood-instagram-embeds {
+  position: relative;
+  isolation: isolate;
+  scroll-margin-top: 7rem;
+}
+.hood-instagram-wave {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  fill: var(--haya-champagne);
+  stroke: #c7a979;
+  stroke-width: 1px;
+  pointer-events: none;
+}
+.hood-instagram-profile {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-bottom: .7rem;
+  color: var(--haya-gold);
+  font-weight: 600;
+  text-underline-offset: .23em;
+}
+.hood-instagram-controls { display: flex; gap: .5rem; flex: none; }
+.hood-instagram-controls button,
+.hood-instagram-preview header button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface, #fffaf2);
+  color: var(--accent);
+  cursor: pointer;
+}
+.hood-instagram-controls button:hover:not(:disabled),
+.hood-instagram-preview header button:hover {
+  background: var(--accent);
+  color: white;
+}
+.hood-instagram-controls button:disabled { opacity: .42; cursor: default; }
+.hood-instagram-embeds__grid {
+  --instagram-gap: clamp(12px, 1.6vw, 24px);
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * var(--instagram-gap)) / 4);
+  gap: var(--instagram-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-block: 4px 14px;
+}
+.hood-instagram-embeds__grid::-webkit-scrollbar { display: none; }
+.hood-instagram-card {
+  min-width: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 1px solid var(--border);
+  border-radius: 1.1rem;
+  background: var(--surface, #fffaf2);
+  box-shadow: 0 7px 16px #56362315;
+}
+.hood-instagram-card__cover {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: var(--surface-hover, #f1e7d7);
+  cursor: pointer;
+}
+.hood-instagram-card__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .35s ease;
+}
+.hood-instagram-card__cover:hover img { transform: scale(1.035); }
+.hood-instagram-card__cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,#32190d40,transparent 40%,#32190d45);
+  pointer-events: none;
+}
+.hood-instagram-card__badge,
+.hood-instagram-card__action {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  background: var(--surface, #fffaf2);
+  color: var(--accent);
+}
+.hood-instagram-card__badge {
+  inset: .65rem auto auto .65rem;
+  padding: .3rem .62rem;
+  border-radius: 2rem;
+  font-size: .75rem;
+  font-weight: 700;
+}
+.hood-instagram-card__action {
+  inset: auto .7rem .7rem auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.hood-instagram-card__caption { padding: .8rem clamp(.65rem, 1.2vw, 1.05rem) 1rem; }
+.hood-instagram-card__caption h3 {
+  margin: 0 0 .3rem;
+  color: var(--text-primary);
+  font-size: .91rem;
+  line-height: 1.4;
+}
+.hood-instagram-card__caption a,
+.hood-instagram-preview__link {
+  color: var(--accent);
+  font-size: .83rem;
+  text-decoration: underline;
+  text-underline-offset: .21em;
+}
+.hood-instagram-embeds :is(a, button):focus-visible,
+.hood-instagram-embeds__grid:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.hood-instagram-preview {
+  width: min(505px, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: .85rem;
+  background: var(--surface, #fffaf2);
+  color: var(--text-primary);
+}
+.hood-instagram-preview::backdrop { background: #302019a8; }
+.hood-instagram-preview header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  margin-bottom: .55rem;
+}
+.hood-instagram-preview h3 { margin: 0; font-size: 1rem; }
+.hood-instagram-preview iframe {
+  display: block;
+  width: 100%;
+  height: min(68dvh, 660px);
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: white;
+}
+.hood-instagram-preview__link { display: inline-block; margin-top: .6rem; }
+@media (max-width: 900px) {
+  .hood-instagram-embeds__grid { grid-auto-columns: calc((100% - 2 * var(--instagram-gap)) / 3); }
+}
+@media (max-width: 650px) {
+  .hood-instagram-embeds__grid { grid-auto-columns: calc((100% - var(--instagram-gap)) / 2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hood-instagram-card__cover img { transition: none; }
+}

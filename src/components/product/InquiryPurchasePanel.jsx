@@ -1,0 +1,11 @@
+import {useLocale} from '../../locales/LocaleContext';
+import {useState} from 'react';
+import {whatsappLink} from '../../config/hoodStore';
+export default function InquiryPurchasePanel({product,colour,onColourChange}){
+  const {t} = useLocale();
+
+ const [quantity,setQuantity]=useState(1),[preferredSize,setPreferredSize]=useState('');
+ const colours=product.inquiry_colours||[];
+ const message=[`Hi Haya Moon Abaya! I would like to enquire about ${product.name}.`,colour&&`Colour: ${colour}`,preferredSize.trim()&&`Preferred size: ${preferredSize.trim()}`,`Quantity: ${quantity}`,typeof window!=='undefined'?`Product link: ${window.location.href}`:'',product.enquiry_only?'Please confirm the price, sizes and availability.':'Please confirm available sizes.' ,product.categories?.slug==='combo-deals-bundles'?'Please also confirm the items included in this bundle.':''].filter(Boolean).join('\n');
+ return <section className="hood-inquiry-panel" aria-label={t("Product enquiry")}>{colours.length>0&&<fieldset><legend>{t("Choose a colour")+' '}<strong>{t(colour)}</strong></legend><div className="hood-inquiry-colours">{colours.map(option=><button type="button" key={option.color} onClick={()=>onColourChange(option.color)} className={colour===option.color?'is-selected':''} aria-pressed={colour===option.color} title={t(option.color)}><i style={{backgroundColor:option.color_hex}} aria-hidden="true"/>{t(option.color)}</button>)}</div></fieldset>}<div className="hood-inquiry-fields"><label>{t("Preferred size")+' '}<span>{t("(optional)")}</span><input value={preferredSize} onChange={event=>setPreferredSize(event.target.value)} maxLength={30} placeholder={t("Ask us about available sizes")}/></label><label>{t("Quantity to enquire about")}<input type="number" min="1" max="1000" step="1" value={quantity} onChange={event=>setQuantity(Math.max(1,Math.min(1000,Math.floor(Number(event.target.value)||1))))}/></label></div><a className="hood-inquiry-cta" href={whatsappLink(message)} target="_blank" rel="noreferrer">{t("View contact information")}</a><p>{product.enquiry_only?t("Contact us to confirm pricing, sizes and availability."):'Choose your preferred colour and tell us your size. Online checkout opens once size options are added.'}</p></section>;
+}

@@ -1,0 +1,53 @@
+import {useLocale} from '../locales/LocaleContext';
+import {ArrowUpRight,X} from 'lucide-react';
+import {Link,useLocation} from 'react-router-dom';
+import {useEffect,useLayoutEffect,useRef} from 'react';
+import {storeNavigation} from '../config/navigation';
+import IconButton from './common/IconButton';
+
+export default function MobileMenu({open,onClose}){
+  const {t} = useLocale();
+
+  const location=useLocation();
+  const panelRef=useRef(null);
+  const previousPath=useRef(location.pathname);
+
+  useLayoutEffect(()=>{
+    const dialog=panelRef.current;
+    if(!dialog)return;
+    if(open&&!dialog.open)dialog.showModal();
+    if(!open&&dialog.open)dialog.close();
+  },[open]);
+
+  useLayoutEffect(()=>{
+    if(!open)return;
+    const previousOverflow=document.body.style.overflow;
+    const onKeyDown=event=>{if(event.key==='Escape'){event.preventDefault();onClose();}};
+    document.body.style.overflow='hidden';
+    window.addEventListener('keydown',onKeyDown);
+    return()=>{document.body.style.overflow=previousOverflow;window.removeEventListener('keydown',onKeyDown);};
+  },[open,onClose]);
+
+  useEffect(()=>{
+    if(previousPath.current!==location.pathname){
+      previousPath.current=location.pathname;
+      if(open)onClose();
+    }
+  },[location.pathname,open,onClose]);
+
+  return <dialog ref={panelRef} id="luxury-mobile-menu" className="luxury-header__drawer" data-open={open} aria-label="Haya Moon Abaya navigation" aria-hidden={!open} onCancel={event=>{event.preventDefault();onClose();}} onClick={event=>{if(event.target===event.currentTarget)onClose();}}>
+    <IconButton className="luxury-header__drawer-close" type="button" label={t("Close navigation menu")} onClick={onClose} icon={<X size={23} strokeWidth={1.5}/>} />
+    <div className="luxury-header__drawer-inner">
+        <p className="luxury-header__drawer-eyebrow">Haya Moon Abaya <span>—</span>{' '+t("A considered wardrobe")}</p>
+      <nav className="luxury-header__drawer-links" aria-label={t("Mobile main navigation")}>
+        {storeNavigation.map((item,index)=><Link key={item.to} to={item.to} onClick={onClose} style={{'--menu-index':index}}>{t(item.label)}<ArrowUpRight size={18} strokeWidth={1.5}/></Link>)}
+      </nav>
+      <nav className="luxury-header__drawer-utilities" aria-label={t("Account and shopping links")}>
+        <Link to="/search" onClick={onClose}>{t("Search collection")}</Link>
+        <Link to="/wishlist" onClick={onClose}>{t("Wishlist")}</Link>
+        <Link to="/cart" onClick={onClose}>{t("Shopping bag")}</Link>
+      </nav>
+      <p className="luxury-header__drawer-signoff">{t("Wedding and occasionwear")}</p>
+    </div>
+  </dialog>;
+}
